@@ -1,4 +1,4 @@
-color-box { background-color: red;
+.color-box { background-color: red;
            width: 40px;
            height: 20px;
            border: 2px solid black;
@@ -24,7 +24,6 @@ p { background-color: darkgray;
 .cat-gallery img {
   display: block;
   object-fit: cover;
-  padding: 2px;
 }
 
 .cat-gallery img:nth-child(1) {
