@@ -47,3 +47,18 @@ p { background-color: darkgray;
   width: 140px;
   height: 210px;
 }
+
+.home-page {
+  background-color: yellow;
+  min-height: 100vh;
+}
+
+.page-two {
+  background-color: cyan;
+  min-height: 100vh;
+}
+
+.page-three {
+  background: linear-gradient(to right, green 50%, black 50%);
+  min-height: 100vh;
+}
